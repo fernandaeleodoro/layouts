@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+.blue {
+    padding: 100px;
+    background-color: rgb(42, 106, 224);
+}
+.yellow {
+    padding: 100px;
+    margin: 20px;
+    background-color: rgb(255, 220, 66);
+}
+.red {
+    padding-right: 340px;
+    background-color: rgb(236, 80, 74);
+}
+.green {
+    padding-bottom: 300px;
+    background-color: rgb(97, 196, 97);
+}
+.orange {
+    padding: 220px;
+    background-color: rgb(238, 167, 36);
+}
+.flex {
+    display: flex;
+}
